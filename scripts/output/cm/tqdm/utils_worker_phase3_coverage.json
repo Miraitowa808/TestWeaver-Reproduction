@@ -1,0 +1,25 @@
+{
+  "file": "..\\codamosa\\replication\\test-apps\\tqdm\\tqdm\\contrib\\utils_worker.py",
+  "total_lines": 29,
+  "covered_lines": 14,
+  "missing_lines": [
+    21,
+    22,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    39,
+    40
+  ],
+  "len_missing_lines": 15,
+  "filter_nums": 52.87356321839081,
+  "coverage_percentage": 48.275862068965516
+}

@@ -1,0 +1,13 @@
+{
+  "file": "..\\codamosa\\replication\\test-apps\\tqdm\\tqdm\\auto.py",
+  "total_lines": 30,
+  "covered_lines": 27,
+  "missing_lines": [
+    26,
+    27,
+    42
+  ],
+  "len_missing_lines": 3,
+  "filter_nums": 56.666666666666664,
+  "coverage_percentage": 90.0
+}

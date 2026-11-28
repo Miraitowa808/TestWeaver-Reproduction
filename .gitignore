@@ -1,0 +1,30 @@
+config/common.sh
+__pycache__/
+pip-cache/
+*.tar
+*.tar.gz
+*.tar.bz2
+docker-images/
+docker/*.tar
+docker/*.tar.gz
+docker/*.tar.bz2
+cache/
+
+# 本地环境变量（含 API key，严禁提交）
+.env
+.env.save*
+
+# 运行产物
+output/
+scripts/tmp_*_test/
+logs/
+scripts/.embedding_cache/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 虚拟环境
+.venv/
+venv/
+
+scripts/.env

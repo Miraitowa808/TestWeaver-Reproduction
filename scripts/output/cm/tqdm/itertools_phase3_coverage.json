@@ -1,0 +1,23 @@
+{
+  "file": "..\\codamosa\\replication\\test-apps\\tqdm\\tqdm\\contrib\\itertools.py",
+  "total_lines": 26,
+  "covered_lines": 13,
+  "missing_lines": [
+    22,
+    23,
+    24,
+    25,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "len_missing_lines": 13,
+  "filter_nums": 37.69230769230769,
+  "coverage_percentage": 50.0
+}

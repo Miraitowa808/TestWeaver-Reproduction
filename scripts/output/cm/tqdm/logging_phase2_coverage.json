@@ -1,0 +1,33 @@
+{
+  "file": "..\\codamosa\\replication\\test-apps\\tqdm\\tqdm\\contrib\\logging.py",
+  "total_lines": 91,
+  "covered_lines": 67,
+  "missing_lines": [
+    35,
+    39,
+    40,
+    41,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    88,
+    89,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+  ],
+  "len_missing_lines": 24,
+  "coverage_percentage": 73.62637362637363
+}

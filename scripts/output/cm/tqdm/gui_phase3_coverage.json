@@ -1,0 +1,27 @@
+{
+  "file": "..\\codamosa\\replication\\test-apps\\tqdm\\tqdm\\gui.py",
+  "total_lines": 132,
+  "covered_lines": 115,
+  "missing_lines": [
+    55,
+    56,
+    57,
+    66,
+    67,
+    68,
+    71,
+    82,
+    83,
+    140,
+    141,
+    142,
+    146,
+    147,
+    148,
+    156,
+    157
+  ],
+  "len_missing_lines": 17,
+  "filter_nums": 29.15642915642916,
+  "coverage_percentage": 87.12121212121212
+}

@@ -1,0 +1,15 @@
+{
+  "file": "..\\codamosa\\replication\\test-apps\\tqdm\\tqdm\\_tqdm_pandas.py",
+  "total_lines": 15,
+  "covered_lines": 10,
+  "missing_lines": [
+    14,
+    15,
+    16,
+    18,
+    19
+  ],
+  "len_missing_lines": 5,
+  "filter_nums": 61.53846153846154,
+  "coverage_percentage": 66.66666666666666
+}
